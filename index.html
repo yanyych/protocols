@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сетевые протоколы — учебный справочник</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#catalog">Сетевые протоколы</a>
+    <span class="header-note">Учебный справочник</span>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <nav aria-label="Разделы справочника">
+      <h2>Содержание</h2>
+      <a href="#catalog">Каталог протоколов</a>
+      <a href="#scenarios">Связи и сценарии</a>
+      <a href="#packets">Примеры обмена</a>
+      <a href="#compare">Сравнение протоколов</a>
+    </nav>
+    <div id="category-nav" class="category-nav">
+      <h2>Категории</h2>
+      <div id="filters" class="filters"></div>
+    </div>
+  </aside>
+  <main>
+    <section id="catalog">
+      <h1>Каталог протоколов</h1>
+      <p class="lead">Назначение, принцип работы и взаимосвязи сетевых протоколов. Темы сгруппированы по функциональному назначению.</p>
+      <div class="toolbar">
+        <label class="search" for="search"><span>Поиск по каталогу</span><input id="search" type="search" placeholder="Название или ключевое слово"></label>
+        <p id="result" class="muted" aria-live="polite"></p>
+      </div>
+      <div class="table-scroll"><table class="catalog-table"><thead><tr><th scope="col">Протокол</th><th scope="col">Назначение</th><th scope="col">Категория</th></tr></thead><tbody id="cards"></tbody></table></div>
+    </section>
+    <section id="scenarios" hidden>
+      <h1>Связи и сценарии</h1>
+      <p class="lead">Типичные последовательности работы нескольких протоколов. Нажмите на название протокола, чтобы прочитать о нем подробнее.</p>
+      <div id="flows"></div>
+    </section>
+    <section id="packets" hidden>
+      <h1>Примеры обмена сообщениями</h1>
+      <p class="lead">Учебные примеры обмена между клиентом и сервером. Выберите протокол и рассмотрите каждый этап.</p>
+      <div id="packet-demo"></div>
+    </section>
+    <section id="compare" hidden>
+      <h1>Сравнение протоколов</h1>
+      <p class="lead">Различия между протоколами, решающими близкие или дополняющие друг друга задачи.</p>
+      <div id="comparisons" class="comparisons"></div>
+    </section>
+  </main>
+</div>
+<dialog id="detail" aria-labelledby="dname">
+  <div class="dialogtop"><span id="dcategory" class="eyebrow"></span><button id="close" aria-label="Закрыть">×</button></div>
+  <h2 id="dname"></h2>
+  <h3>Назначение</h3><p id="dpurpose"></p>
+  <h3>Принцип работы</h3><p id="dexchange"></p>
+  <h3>Связанные темы</h3><div id="drelated" class="filters"></div>
+</dialog>
+<script src="protocols.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
